@@ -1,4 +1,4 @@
-package opps;
+package opps.encapsulation;
 
 public class Bank {
     private double Balance;

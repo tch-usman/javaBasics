@@ -1,4 +1,4 @@
-package opps;
+package opps.encapsulation;
 
 public class game {
     public static void main(String[] args) {

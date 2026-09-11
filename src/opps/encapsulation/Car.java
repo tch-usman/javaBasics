@@ -1,4 +1,4 @@
-package opps;
+package opps.encapsulation;
 
 class Vehicle {
     String brand;

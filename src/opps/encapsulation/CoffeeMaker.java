@@ -1,4 +1,4 @@
-package opps;
+package opps.encapsulation;
 
 public class CoffeeMaker {
     private String brand;
@@ -61,5 +61,6 @@ public class CoffeeMaker {
             CoffeeMaker c2 = new CoffeeMaker("Lavazza","Italian",246);
             c2.brew();
         }
+
     }
 }

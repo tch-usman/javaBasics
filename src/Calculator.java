@@ -3,10 +3,7 @@
 import java.util.Scanner;
 
 public class Calculator{
-    /*
-        Hey, it's been so long left java but from now im going to try to keep it on track, and it's my first quick
-        test. im creating a calculator using if-else for fun its really so easy and good to understand if-else concept.><
-     */
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 //    Declaring Variables.

@@ -1,4 +1,4 @@
-package opps;
+package opps.encapsulation;
 
 public class Smartphone {
    private String brand;
