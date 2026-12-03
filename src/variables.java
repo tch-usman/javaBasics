@@ -15,14 +15,14 @@ public class Basics {
         char currency;
         currency = '$';
 
-        boolean isRaining;
-        isRaining = false;
+        boolean isWalking;
+        isWalking = false;
 
 //       Using variables values
         System.out.println("Your name is "+name);
         System.out.println("You are "+age+" years old");
         System.out.println("You have "+cash+currency);
-        System.out.println("Raining is= "+isRaining);
+        System.out.println("Raining is= "+isWalking);
 
 
    }
